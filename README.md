@@ -61,7 +61,6 @@ car-price-predictor/
 -  Kms Driven vs Average Price (Line Plot by Bins)
 ![alt text](<Screenshot 2025-08-02 222054.png>)
 
-
 ##  Model Evaluation
 
 | Metric        | Score (example)|
